@@ -1,5 +1,7 @@
 # :heavy_check_mark: Correct C++
 
+[Go to the nicely rendered website](https://richelbilderbeek.github.io/correct_cpp/).
+
 Branch|[![Travis CI logo](pics/TravisCI.png)](https://travis-ci.org)
 ---|---
 master|[![Build Status](https://travis-ci.org/richelbilderbeek/correct_cpp.svg?branch=master)](https://travis-ci.org/richelbilderbeek/correct_cpp)
