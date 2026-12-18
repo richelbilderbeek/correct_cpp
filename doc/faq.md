@@ -234,7 +234,7 @@ No, this is a course, in which each chapter holds an exercise. That exercise sho
 I this course at:
 
  * the [Dojo](https://github.com/richelbilderbeek/Dojo) of [De Jonge Onderzoekers](http://www.djog.nl/) in the city of Groningen, The Netherlands 
- * the [Arduino course](https://github.com/richelbilderbeek/ArduinoCourse) of [De Jonge Onderzoekers](http://www.djog.nl/) in the city of Groningen, The Netherlands
+ * the [Arduino course](https://github.com/djog/arduino_cursus) of [De Jonge Onderzoekers](http://www.djog.nl/) in the city of Groningen, The Netherlands
 
 ## How to write my own `.travis.yml` files?
 
